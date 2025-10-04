@@ -1,0 +1,49 @@
+[gd_scene load_steps=4 format=3 uid="uid://bdlbnov0dprlm"]
+
+[ext_resource type="Script" uid="uid://vi66ngcylquj" path="res://main_menu.gd" id="1_eiy7p"]
+[ext_resource type="Texture2D" uid="uid://beq2ioumo7xjs" path="res://Art/Portada.png" id="1_i26rj"]
+[ext_resource type="AudioStream" uid="uid://b3fxg035nperl" path="res://Music/DOCTOR STRANGE SUPREMO Y SUS GRANDES PODERES Pato Lucas - El Hechicero.ogg" id="2_h7a2f"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_eiy7p")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_direction = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 13.875001
+anchor_top = 11.862
+anchor_right = 13.875001
+anchor_bottom = 11.862
+offset_left = -86.00006
+offset_top = -80.48001
+offset_right = -14.731567
+offset_bottom = 9.51712
+scale = Vector2(2.4134076, 1.7889462)
+alignment = 1
+
+[node name="StartButton" type="Button" parent="VBoxContainer"]
+modulate = Color(5.7756904e-07, 0.7716095, 0.91761917, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+text = "Inciar"
+
+[node name="QuitButton" type="Button" parent="VBoxContainer"]
+modulate = Color(1, 0, 0, 1)
+layout_mode = 2
+text = "Salir"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_h7a2f")
+volume_db = -20.293
+autoplay = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(576.5, 321.75003)
+scale = Vector2(1.1259764, 0.7382589)
+texture = ExtResource("1_i26rj")

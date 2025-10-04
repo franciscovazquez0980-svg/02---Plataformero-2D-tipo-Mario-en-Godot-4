@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3 uid="uid://b1pjijmq6wd74"]
+
+[ext_resource type="Texture2D" uid="uid://cnlhhyan57y0e" path="res://Art/GameOver.png" id="1_ji7mg"]
+[ext_resource type="Script" uid="uid://bxn4awvsbgeci" path="res://game_over_ui.gd" id="1_xu1am"]
+
+[node name="GameOverUI" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_xu1am")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(576, 327.25)
+scale = Vector2(1.0428572, 0.7052801)
+texture = ExtResource("1_ji7mg")
+
+[node name="Reintentar" type="Button" parent="."]
+modulate = Color(1, 0.5921569, 0, 1)
+offset_left = 428.0
+offset_top = 375.0
+offset_right = 668.0
+offset_bottom = 445.0
+theme_override_font_sizes/font_size = 37
+text = "Reintentar"
+
+[connection signal="pressed" from="Reintentar" to="." method="_on_reintentar_pressed"]

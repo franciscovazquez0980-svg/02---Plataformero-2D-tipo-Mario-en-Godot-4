@@ -1,0 +1,81 @@
+[gd_scene load_steps=8 format=3 uid="uid://cnfhajnggf7en"]
+
+[ext_resource type="Script" uid="uid://b5pcu041gavg1" path="res://plataforma_10.gd" id="1_b0jh1"]
+[ext_resource type="Texture2D" uid="uid://c18imau0u5j7t" path="res://Art/Plataformas_7.png" id="2_huchy"]
+[ext_resource type="Texture2D" uid="uid://dbm2fbrc7yk73" path="res://Art/Plataformas_10.png" id="3_pyeds"]
+[ext_resource type="Texture2D" uid="uid://dfcxk2jyrvqaw" path="res://Art/Plataformas_11.png" id="4_anq55"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6jgki"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_huchy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_huchy")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_huchy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_pyeds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_anq55")
+}],
+"loop": false,
+"name": &"destruyendo",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_anq55")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_pyeds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_huchy")
+}],
+"loop": false,
+"name": &"regenerando",
+"speed": 3.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6tb4l"]
+size = Vector2(96, 25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b0jh1"]
+size = Vector2(96, 25)
+
+[node name="Plataforma_10" type="StaticBody2D"]
+script = ExtResource("1_b0jh1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_6jgki")
+animation = &"regenerando"
+frame = 2
+frame_progress = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_6tb4l")
+
+[node name="TimerDestruccion" type="Timer" parent="."]
+
+[node name="TimerRegeneracion" type="Timer" parent="."]
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_b0jh1")
+disabled = true
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

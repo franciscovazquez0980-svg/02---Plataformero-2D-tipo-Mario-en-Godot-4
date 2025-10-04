@@ -1,0 +1,550 @@
+[gd_scene load_steps=29 format=3 uid="uid://dm4gd8wrno5si"]
+
+[ext_resource type="Script" uid="uid://dkifapsanysb1" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://bidypmd7xb0t2" path="res://Art/Paisaje.png" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://jycvrfix4xny" path="res://plataforma_3.tscn" id="3_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://c51fh68bcpl2a" path="res://plataforma.tscn" id="4_lquwl"]
+[ext_resource type="PackedScene" uid="uid://ee3vjp551l6j" path="res://plataforma_2.tscn" id="5_7mycd"]
+[ext_resource type="PackedScene" uid="uid://cckmt6vyrfivc" path="res://player.tscn" id="6_7mycd"]
+[ext_resource type="PackedScene" uid="uid://bo3houxb8vflh" path="res://plataforma_4.tscn" id="7_5vw27"]
+[ext_resource type="PackedScene" uid="uid://cds6tlvmx5pir" path="res://plataforma_7.tscn" id="8_kek77"]
+[ext_resource type="PackedScene" uid="uid://dj2njt5bnu7mc" path="res://plataforma_6.tscn" id="11_dg77c"]
+[ext_resource type="Script" uid="uid://crw31fleog1tk" path="res://enemigo_1.gd" id="11_lswn8"]
+[ext_resource type="PackedScene" uid="uid://dotgtfvd87flq" path="res://platforma_5.tscn" id="12_ycdy4"]
+[ext_resource type="PackedScene" uid="uid://ckpwuqccesq7" path="res://enemigo.tscn" id="13_ycdy4"]
+[ext_resource type="PackedScene" uid="uid://cf0qk3u08bhg0" path="res://enemigo1.tscn" id="14_w48qg"]
+[ext_resource type="PackedScene" uid="uid://e24qg2xbptkv" path="res://hud.tscn" id="15_2cqfq"]
+[ext_resource type="PackedScene" uid="uid://dtak5ulh1yta3" path="res://enemigo2.tscn" id="15_vivmo"]
+[ext_resource type="PackedScene" uid="uid://bj86000od8e53" path="res://orb.tscn" id="16_074og"]
+[ext_resource type="PackedScene" uid="uid://c8ub6wrqy1id0" path="res://health_ui.tscn" id="18_074og"]
+[ext_resource type="PackedScene" uid="uid://0brtg3xd7hc8" path="res://portal.tscn" id="19_getpj"]
+[ext_resource type="AudioStream" uid="uid://d1d03uv1dduvy" path="res://Music/HUNTR X (Huntrix) - Golden (Medieval Cover Bardcore).ogg" id="19_ryguw"]
+[ext_resource type="PackedScene" uid="uid://8qmybaiuv42s" path="res://coin.tscn" id="20_82xsv"]
+[ext_resource type="PackedScene" uid="uid://bu8qwhmq7ibtc" path="res://fire_power_up.tscn" id="20_getpj"]
+[ext_resource type="Texture2D" uid="uid://dvf3lj6qlwhi" path="res://Art/lava-removebg-preview.png" id="21_getpj"]
+[ext_resource type="Texture2D" uid="uid://b2x4bpag6kxaf" path="res://Art/decoracion/1759533980915.png" id="22_1u8w0"]
+[ext_resource type="Texture2D" uid="uid://xr5ee06hjbs3" path="res://Art/decoracion/1759534215351.png" id="23_0odxb"]
+[ext_resource type="Texture2D" uid="uid://v3nwjfneo8ll" path="res://Art/decoracion/Screenshot_20251003-103117-976-removebg-preview.png" id="23_lswn8"]
+[ext_resource type="Texture2D" uid="uid://htjdchgsawsa" path="res://Art/decoracion/1759534246388.png" id="24_0odxb"]
+[ext_resource type="Texture2D" uid="uid://dwv7lv5s05xtx" path="res://Art/decoracion/Screenshot_20251003-085426-123-removebg-preview.png" id="24_lswn8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_82xsv"]
+size = Vector2(5214, 63)
+
+[node name="main" type="Node"]
+script = ExtResource("1_ig7tw")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_left = -796.0
+offset_top = -243.0
+offset_right = 4406.0
+offset_bottom = 817.0
+texture = ExtResource("2_h2yge")
+
+[node name="Plataforma3" parent="." instance=ExtResource("3_1bvp3")]
+position = Vector2(243, 624)
+
+[node name="Plataforma4" parent="." instance=ExtResource("3_1bvp3")]
+position = Vector2(1285, 335)
+
+[node name="Plataforma6" parent="." instance=ExtResource("3_1bvp3")]
+position = Vector2(2012, 250)
+
+[node name="Plataforma10" parent="." instance=ExtResource("3_1bvp3")]
+position = Vector2(2527, 135)
+
+[node name="Plataforma7" parent="." instance=ExtResource("3_1bvp3")]
+position = Vector2(2523, 651)
+
+[node name="Plataforma8" parent="." instance=ExtResource("3_1bvp3")]
+position = Vector2(3012, 651)
+
+[node name="Plataforma9" parent="." instance=ExtResource("3_1bvp3")]
+position = Vector2(3502, 651)
+
+[node name="Plataforma5" parent="." instance=ExtResource("3_1bvp3")]
+position = Vector2(794, 335)
+
+[node name="Plataforma1" parent="." instance=ExtResource("4_lquwl")]
+position = Vector2(677, 605)
+
+[node name="Plataforma2" parent="." instance=ExtResource("5_7mycd")]
+position = Vector2(975, 597)
+
+[node name="Plataforma_4" parent="." instance=ExtResource("7_5vw27")]
+position = Vector2(-450, 589)
+
+[node name="Plataforma_5" parent="." instance=ExtResource("7_5vw27")]
+position = Vector2(3941, 687)
+
+[node name="plataforma_7" parent="." instance=ExtResource("8_kek77")]
+position = Vector2(-169, 583)
+
+[node name="plataforma_8" parent="." instance=ExtResource("8_kek77")]
+position = Vector2(1520, 563)
+
+[node name="plataforma_10" parent="." instance=ExtResource("8_kek77")]
+position = Vector2(1354, 596)
+
+[node name="plataforma_11" parent="." instance=ExtResource("8_kek77")]
+position = Vector2(1671, 321)
+
+[node name="plataforma_12" parent="." instance=ExtResource("8_kek77")]
+position = Vector2(2099, 477)
+
+[node name="plataforma_14" parent="." instance=ExtResource("8_kek77")]
+position = Vector2(2249, 436)
+
+[node name="plataforma_19" parent="." instance=ExtResource("8_kek77")]
+position = Vector2(2893, 147)
+
+[node name="plataforma_20" parent="." instance=ExtResource("8_kek77")]
+position = Vector2(2979, 253)
+
+[node name="plataforma_15" parent="." instance=ExtResource("8_kek77")]
+position = Vector2(2412, 384)
+
+[node name="plataforma_16" parent="." instance=ExtResource("8_kek77")]
+position = Vector2(2558, 350)
+
+[node name="plataforma_17" parent="." instance=ExtResource("8_kek77")]
+position = Vector2(2698, 320)
+
+[node name="plataforma_18" parent="." instance=ExtResource("8_kek77")]
+position = Vector2(2847, 284)
+
+[node name="plataforma_13" parent="." instance=ExtResource("8_kek77")]
+position = Vector2(2134, 654)
+
+[node name="plataforma_21" parent="." instance=ExtResource("8_kek77")]
+position = Vector2(1980, 510)
+
+[node name="plataforma_9" parent="." instance=ExtResource("8_kek77")]
+position = Vector2(1171, 617)
+
+[node name="plataforma_6" parent="." instance=ExtResource("11_dg77c")]
+position = Vector2(1914, 589)
+
+[node name="Platforma_5" parent="." instance=ExtResource("12_ycdy4")]
+position = Vector2(1719, 588)
+
+[node name="Platforma_6" parent="." instance=ExtResource("12_ycdy4")]
+position = Vector2(3056, 247)
+
+[node name="PuntoPatrulla1" type="Marker2D" parent="."]
+position = Vector2(564, 228)
+
+[node name="PuntoPatrulla3" type="Marker2D" parent="."]
+position = Vector2(1773, 165)
+
+[node name="PuntoPatrulla6" type="Marker2D" parent="."]
+position = Vector2(2288, 572)
+
+[node name="PuntoPatrulla2" type="Marker2D" parent="."]
+position = Vector2(1498, 246)
+
+[node name="PuntoPatrulla4" type="Marker2D" parent="."]
+position = Vector2(2245, 166)
+
+[node name="PuntoPatrulla5" type="Marker2D" parent="."]
+position = Vector2(3714, 569)
+
+[node name="HUD" parent="." instance=ExtResource("15_2cqfq")]
+
+[node name="Orb" parent="." groups=["orbs"] instance=ExtResource("16_074og")]
+position = Vector2(-447, 474)
+
+[node name="Orb2" parent="." groups=["orbs"] instance=ExtResource("16_074og")]
+position = Vector2(629, 258)
+orb_id = 1
+
+[node name="Orb3" parent="." groups=["orbs"] instance=ExtResource("16_074og")]
+position = Vector2(3088, 575)
+orb_id = 2
+
+[node name="coin60" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(133, 559)
+
+[node name="coin61" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(5, 561)
+
+[node name="coin50" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(-540, 500)
+
+[node name="coin51" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(-353, 499)
+
+[node name="coin52" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(-169, 540)
+
+[node name="coin53" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(-391, 462)
+
+[node name="coin55" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(-354, 462)
+
+[node name="coin56" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(-538, 457)
+
+[node name="coin58" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(-497, 457)
+
+[node name="coin57" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(-497, 497)
+
+[node name="coin54" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(-391, 501)
+
+[node name="coin2" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(371, 568)
+
+[node name="coin5" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(458, 573)
+
+[node name="coin6" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(1049, 553)
+
+[node name="coin10" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(1511, 521)
+
+[node name="coin13" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(1655, 557)
+
+[node name="coin14" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(1861, 505)
+
+[node name="coin17" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2407, 341)
+
+[node name="coin21" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2986, 205)
+
+[node name="coin25" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2742, 83)
+
+[node name="coin28" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2542, 79)
+
+[node name="coin30" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(1809, 199)
+
+[node name="coin43" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(1086, 285)
+
+[node name="coin47" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(574, 285)
+
+[node name="coin48" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(989, 280)
+
+[node name="coin49" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(793, 281)
+
+[node name="coin46" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(1281, 288.00003)
+rotation = -0.046393443
+
+[node name="coin44" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(1474, 287)
+
+[node name="coin45" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(1671, 285)
+
+[node name="coin31" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2193, 201)
+
+[node name="coin29" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2336, 85)
+
+[node name="coin32" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2022, 197)
+
+[node name="coin26" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2901, 102)
+
+[node name="coin27" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(3122, 159)
+
+[node name="coin22" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2705, 277)
+
+[node name="coin24" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2854, 236)
+
+[node name="coin23" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2559, 307)
+
+[node name="coin18" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2251, 392)
+
+[node name="coin19" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2095, 431)
+
+[node name="coin62" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(1994, 460)
+
+[node name="coin20" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2131, 617)
+
+[node name="coin33" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(3017, 598)
+
+[node name="coin38" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(3017, 598)
+rotation = 0.045191057
+
+[node name="coin34" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2862, 596)
+
+[node name="coin39" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(3215, 600)
+
+[node name="coin40" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(3278, 600)
+
+[node name="coin41" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(3528, 597)
+
+[node name="coin42" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(3716, 601)
+
+[node name="coin35" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2544, 589)
+
+[node name="coin36" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2335, 594)
+
+[node name="coin37" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(2731, 596)
+
+[node name="coin16" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(1977, 582)
+
+[node name="coin15" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(1755, 509)
+
+[node name="coin11" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(1348, 557)
+
+[node name="coin12" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(1164, 580)
+
+[node name="coin7" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(900, 551)
+
+[node name="coin8" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(748, 558)
+
+[node name="coin9" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(601, 558)
+
+[node name="coin3" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(314, 569)
+
+[node name="coin4" parent="." groups=["coins"] instance=ExtResource("20_82xsv")]
+position = Vector2(263, 557)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="HealthUI" parent="CanvasLayer" instance=ExtResource("18_074og")]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("19_ryguw")
+volume_db = -13.951
+autoplay = true
+
+[node name="FirePowerUp" parent="." instance=ExtResource("20_getpj")]
+position = Vector2(-446, 444)
+
+[node name="hongos" type="Sprite2D" parent="."]
+position = Vector2(260, 589)
+scale = Vector2(0.04814815, 0.032828294)
+texture = ExtResource("22_1u8w0")
+
+[node name="hongos4" type="Sprite2D" parent="."]
+position = Vector2(3081.9998, 610)
+scale = Vector2(0.065740824, 0.047979757)
+texture = ExtResource("22_1u8w0")
+
+[node name="hongos5" type="Sprite2D" parent="."]
+position = Vector2(2454.9998, 95.99994)
+scale = Vector2(0.065740824, 0.047979757)
+texture = ExtResource("22_1u8w0")
+
+[node name="hongos2" type="Sprite2D" parent="."]
+position = Vector2(622, 296)
+scale = Vector2(0.0920106, 0.078443944)
+texture = ExtResource("23_0odxb")
+
+[node name="hongos3" type="Sprite2D" parent="."]
+position = Vector2(1660.0001, 596)
+scale = Vector2(0.0920106, 0.078443944)
+texture = ExtResource("23_0odxb")
+
+[node name="piedras" type="Sprite2D" parent="."]
+position = Vector2(967.75, 572.65625)
+scale = Vector2(0.07529234, 0.05839067)
+texture = ExtResource("24_lswn8")
+
+[node name="piedras2" type="Sprite2D" parent="."]
+position = Vector2(1199.375, 295.82816)
+scale = Vector2(0.11513155, 0.09220925)
+texture = ExtResource("24_lswn8")
+
+[node name="piedras5" type="Sprite2D" parent="."]
+position = Vector2(1981.9999, 480.99997)
+scale = Vector2(0.11513155, 0.09220925)
+texture = ExtResource("24_lswn8")
+
+[node name="piedras4" type="Sprite2D" parent="."]
+position = Vector2(3074, 176)
+scale = Vector2(0.11513155, 0.09220925)
+texture = ExtResource("23_lswn8")
+
+[node name="piedras3" type="Sprite2D" parent="."]
+position = Vector2(-448.00003, 511)
+scale = Vector2(0.11513155, 0.09220925)
+texture = ExtResource("24_lswn8")
+
+[node name="Bandera" type="Sprite2D" parent="."]
+position = Vector2(1407.9999, 223.00002)
+scale = Vector2(0.27561086, 0.28286478)
+texture = ExtResource("24_0odxb")
+
+[node name="Bandera4" type="Sprite2D" parent="."]
+position = Vector2(675, 500.00003)
+scale = Vector2(0.27561086, 0.28286478)
+texture = ExtResource("24_0odxb")
+
+[node name="Bandera8" type="Sprite2D" parent="."]
+position = Vector2(409.99997, 510.00003)
+scale = Vector2(0.27561086, 0.28286478)
+texture = ExtResource("24_0odxb")
+
+[node name="Bandera9" type="Sprite2D" parent="."]
+position = Vector2(58.99999, 510.00003)
+scale = Vector2(0.27561086, 0.28286478)
+texture = ExtResource("24_0odxb")
+
+[node name="Bandera2" type="Sprite2D" parent="."]
+position = Vector2(2409, 536.00006)
+scale = Vector2(0.27561086, 0.28286478)
+texture = ExtResource("24_0odxb")
+
+[node name="Bandera5" type="Sprite2D" parent="."]
+position = Vector2(2683, 22)
+scale = Vector2(0.27561086, 0.28286478)
+texture = ExtResource("24_0odxb")
+
+[node name="Bandera6" type="Sprite2D" parent="."]
+position = Vector2(2062, 137.00002)
+scale = Vector2(0.27561086, 0.28286478)
+texture = ExtResource("24_0odxb")
+
+[node name="Bandera3" type="Sprite2D" parent="."]
+position = Vector2(3646, 538.00006)
+scale = Vector2(0.27561086, 0.28286478)
+texture = ExtResource("24_0odxb")
+
+[node name="Enemigo3" parent="." node_paths=PackedStringArray("patrol_point_a", "patrol_point_b") instance=ExtResource("14_w48qg")]
+position = Vector2(2639, 565)
+patrol_point_a = NodePath("../PuntoPatrulla5")
+patrol_point_b = NodePath("../PuntoPatrulla6")
+
+[node name="Enemigo" parent="." node_paths=PackedStringArray("patrol_point_a", "patrol_point_b") instance=ExtResource("13_ycdy4")]
+position = Vector2(908, 243)
+patrol_point_a = NodePath("../PuntoPatrulla1")
+patrol_point_b = NodePath("../PuntoPatrulla2")
+
+[node name="Enemigo2" parent="." node_paths=PackedStringArray("patrol_point_a", "patrol_point_b") instance=ExtResource("13_ycdy4")]
+position = Vector2(1919, 160)
+script = ExtResource("11_lswn8")
+patrol_point_a = NodePath("../PuntoPatrulla3")
+patrol_point_b = NodePath("../PuntoPatrulla4")
+
+[node name="Enemigo4" parent="." node_paths=PackedStringArray("patrol_point_a", "patrol_point_b") instance=ExtResource("15_vivmo")]
+position = Vector2(3417, 597)
+patrol_point_a = NodePath("../PuntoPatrulla6")
+patrol_point_b = NodePath("../PuntoPatrulla5")
+
+[node name="player" parent="." instance=ExtResource("6_7mycd")]
+position = Vector2(207, 537)
+
+[node name="ZonaMuerte" type="Area2D" parent="."]
+collision_mask = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="ZonaMuerte"]
+position = Vector2(1803, 827.25006)
+scale = Vector2(10.456, 1.3570001)
+texture = ExtResource("21_getpj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZonaMuerte"]
+position = Vector2(1779, 836)
+shape = SubResource("RectangleShape2D_82xsv")
+
+[node name="Portal" parent="." instance=ExtResource("19_getpj")]
+position = Vector2(3935, 569)
+collision_layer = 4
+collision_mask = 2
+
+[connection signal="coin_collected" from="coin60" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin61" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin50" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin51" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin52" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin53" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin55" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin56" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin58" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin57" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin54" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin2" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin5" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin6" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin10" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin13" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin14" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin17" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin21" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin25" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin28" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin30" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin43" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin47" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin48" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin49" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin46" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin44" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin45" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin31" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin29" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin32" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin26" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin27" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin22" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin24" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin23" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin18" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin19" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin62" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin20" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin33" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin38" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin34" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin39" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin40" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin41" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin42" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin35" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin36" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin37" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin16" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin15" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin11" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin12" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin7" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin8" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin9" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin3" to="." method="_on_coin_coin_collected"]
+[connection signal="coin_collected" from="coin4" to="." method="_on_coin_coin_collected"]
+[connection signal="body_entered" from="ZonaMuerte" to="player" method="_on_zona_muerte_body_entered"]

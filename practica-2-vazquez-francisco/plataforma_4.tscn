@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bo3houxb8vflh"]
+
+[ext_resource type="Texture2D" uid="uid://xuwgkndbqf8t" path="res://Art/Plataformas_4.png" id="1_vj07w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jlpad"]
+size = Vector2(226, 124)
+
+[node name="Plataforma_4" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_vj07w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1, -1)
+shape = SubResource("RectangleShape2D_jlpad")

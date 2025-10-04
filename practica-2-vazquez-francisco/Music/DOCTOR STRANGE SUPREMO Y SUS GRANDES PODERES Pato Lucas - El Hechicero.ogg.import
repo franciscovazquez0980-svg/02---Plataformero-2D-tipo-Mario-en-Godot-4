@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b3fxg035nperl"
+path="res://.godot/imported/DOCTOR STRANGE SUPREMO Y SUS GRANDES PODERES Pato Lucas - El Hechicero.ogg-604bfeac9fc0c6c4724bf2daf67b93a2.oggvorbisstr"
+
+[deps]
+
+source_file="res://Music/DOCTOR STRANGE SUPREMO Y SUS GRANDES PODERES Pato Lucas - El Hechicero.ogg"
+dest_files=["res://.godot/imported/DOCTOR STRANGE SUPREMO Y SUS GRANDES PODERES Pato Lucas - El Hechicero.ogg-604bfeac9fc0c6c4724bf2daf67b93a2.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

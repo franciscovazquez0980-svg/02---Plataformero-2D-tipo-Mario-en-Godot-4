@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3 uid="uid://ld76ttrjk0wp"]
+
+[ext_resource type="Script" uid="uid://dwjhubckdwbbn" path="res://level_complete_ui.gd" id="1_mcn7r"]
+[ext_resource type="Texture2D" uid="uid://b2mrgsmlpy4k8" path="res://Art/Victoria.png" id="2_cbdcg"]
+
+[node name="level_complete_ui" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_mcn7r")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(575.00006, 327)
+scale = Vector2(1.0330358, 0.70366377)
+texture = ExtResource("2_cbdcg")
+
+[node name="Button" type="Button" parent="."]
+modulate = Color(0.007843138, 1, 0.03529412, 1)
+offset_left = 457.0
+offset_top = 395.0
+offset_right = 644.0
+offset_bottom = 457.0
+theme_override_font_sizes/font_size = 39
+text = "Repetir"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

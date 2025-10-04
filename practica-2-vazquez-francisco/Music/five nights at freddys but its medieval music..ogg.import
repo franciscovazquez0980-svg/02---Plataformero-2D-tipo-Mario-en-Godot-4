@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cjlt7gyom6lug"
+path="res://.godot/imported/five nights at freddys but its medieval music..ogg-a9b0174ff9f18c812b9c68e9c33ac82a.oggvorbisstr"
+
+[deps]
+
+source_file="res://Music/five nights at freddys but its medieval music..ogg"
+dest_files=["res://.godot/imported/five nights at freddys but its medieval music..ogg-a9b0174ff9f18c812b9c68e9c33ac82a.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

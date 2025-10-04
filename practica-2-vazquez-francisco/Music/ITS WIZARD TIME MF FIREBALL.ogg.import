@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://tm56u4rukuwx"
+path="res://.godot/imported/ITS WIZARD TIME MF FIREBALL.ogg-87de2216b2e01c69555f518c83436a8f.oggvorbisstr"
+
+[deps]
+
+source_file="res://Music/ITS WIZARD TIME MF FIREBALL.ogg"
+dest_files=["res://.godot/imported/ITS WIZARD TIME MF FIREBALL.ogg-87de2216b2e01c69555f518c83436a8f.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

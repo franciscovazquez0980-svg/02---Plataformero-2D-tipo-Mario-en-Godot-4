@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d1d03uv1dduvy"
+path="res://.godot/imported/HUNTR X (Huntrix) - Golden (Medieval Cover Bardcore).ogg-1cc7cc4c212e2dc0510f691ad3d20397.oggvorbisstr"
+
+[deps]
+
+source_file="res://Music/HUNTR X (Huntrix) - Golden (Medieval Cover Bardcore).ogg"
+dest_files=["res://.godot/imported/HUNTR X (Huntrix) - Golden (Medieval Cover Bardcore).ogg-1cc7cc4c212e2dc0510f691ad3d20397.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

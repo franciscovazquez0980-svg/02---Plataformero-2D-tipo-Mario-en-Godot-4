@@ -1,0 +1,26 @@
+[gd_scene load_steps=4 format=3 uid="uid://dj2njt5bnu7mc"]
+
+[ext_resource type="Texture2D" uid="uid://cl5a0tlrv2i0a" path="res://Art/Plataformas_6.png" id="1_m8cm6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m8cm6"]
+size = Vector2(123, 30)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hnc1r"]
+size = Vector2(50, 108)
+
+[node name="plataforma_6" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_m8cm6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-36.5, -40)
+shape = SubResource("RectangleShape2D_m8cm6")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="."]
+position = Vector2(37, 38)
+shape = SubResource("RectangleShape2D_m8cm6")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="."]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_hnc1r")

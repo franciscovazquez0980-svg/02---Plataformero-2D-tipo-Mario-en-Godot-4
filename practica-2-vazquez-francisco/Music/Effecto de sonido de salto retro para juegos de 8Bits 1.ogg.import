@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ch428mnj1td4t"
+path="res://.godot/imported/Effecto de sonido de salto retro para juegos de 8Bits 1.ogg-9b1d5eec0b89e4a646ec11101e9e9aae.oggvorbisstr"
+
+[deps]
+
+source_file="res://Music/Effecto de sonido de salto retro para juegos de 8Bits 1.ogg"
+dest_files=["res://.godot/imported/Effecto de sonido de salto retro para juegos de 8Bits 1.ogg-9b1d5eec0b89e4a646ec11101e9e9aae.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
